@@ -1,0 +1,8 @@
+{
+  "bhojpuri": { "ui": "hi", "tts": "hi", "numtowords": "hi", "alternates": [] },
+  "ghaziabadi": { "ui": "hi", "tts": "hi", "numtowords": "hi", "alternates": [] },
+  "marwadi": { "ui": "hi", "tts": "hi", "numtowords": "hi", "alternates": ["gu"] },
+  "rajasthani": { "ui": "hi", "tts": "hi", "numtowords": "hi", "alternates": [] },
+  "bihari": { "ui": "mai", "tts": "hi", "numtowords": "mai", "alternates": ["hi"] },
+  "hinglish": { "ui": "en", "tts": "hi", "numtowords": "hi", "alternates": ["en"] }
+}

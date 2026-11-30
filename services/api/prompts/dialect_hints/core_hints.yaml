@@ -1,0 +1,23 @@
+version: "1.0.0"
+copula_variants:
+  hi: ["hai", "hain", "tha"]
+  bhojpuri: ["ba", "baate", "wa", "hau", "rahal"]
+  bihari: ["chhai", "chhe", "hau", "ba"]
+  marwadi: ["hai", "sa", "ho"]
+  rajasthani: ["hai", "chhe", "ho"]
+  ghaziabadi: ["hai", "se", "tha"]
+action_verbs:
+  credit_sale:
+    hi: ["udhaar", "baaki", "likh do", "le gaya"]
+    bhojpuri: ["lai gawa", "le gail", "udhaar likh da", "baaki ba"]
+    mr: ["udhaar", "ghetla", "khataat lihaa"]
+    ta: ["kadan", "eduthukondaar", "ezhuthunga"]
+    te: ["appu", "teesukunnaru", "raayandi"]
+    bn: ["baki", "dhaar", "niye geche"]
+    gu: ["udhaar", "baki", "lakhjo"]
+    pa: ["udhaar", "baaki", "likh deo"]
+    ur: ["udhaar", "baqi", "likh dein"]
+    kn: ["saala", "baaki", "baredittukolli"]
+    ml: ["kadam", "baakki", "ezhuthuka"]
+local_units: { paav: "0.25 kg", pao: "0.25 kg", adha_kilo: "0.5 kg", sher: "0.933 kg", dhai: "2.5 kg", kil: "1 kg" }
+spoken_numbers: { dedh_sau: 150, dhai_sau: 250, sawa_sau: 125, paune_do: 1.75, sawa_teen: 3.25 }

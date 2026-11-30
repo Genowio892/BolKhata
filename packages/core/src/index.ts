@@ -1,0 +1,11 @@
+export { BOLKHATA_CONFIG } from "./constants/config.js";
+export { rupeesToPaise, splitPaise, toPaise, type Paise } from "./types/money.js";
+export type { CanonicalUnit, Customer, InventoryItem, LedgerEntry, LedgerEntryType, LineItemRecord, ShopSettings, SyncOperation } from "./types/entities.js";
+export { IntentEnum, ParsedEntitiesSchema, ParsedItemSchema, VoiceParseResultSchema, type ParsedEntities, type ParsedItem, type VoiceIntentType, type VoiceParseResult } from "./schemas/voice-intent.js";
+export type { AudioCaptureResult, HapticsAdapter, NumberSpeakerAdapter, ShareAdapter, SpeechInputAdapter, SpeechOutputAdapter, StorageAdapter, WakeWordAdapter } from "./adapters/interfaces.js";
+export { computeLineTotalPaise, convertToBaseUnit, normalizeUnit, type NormalizedQuantity } from "./units/normalize.js";
+export { findFuzzyMatches, phoneticSimilarity, toPhoneticSkeleton, type MatchCandidate } from "./matching/phonetic.js";
+export { applyEntryToCustomerBalance, canUndoEntry, computeDailySummary, computeTotalPendingCredit, createLedgerEntry, type DailySummary } from "./ledger/ledger-service.js";
+export { deductStock, getLowStockItems, restockItem, updateItemPrice } from "./inventory/inventory-service.js";
+export { parseSpokenConfirmation, type SpokenConfirmation } from "./voice/yes-no.js";
+export { OfflineNumberSpeaker, RemoteNumberSpeaker } from "./voice/number-speaker.js";

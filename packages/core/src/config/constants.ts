@@ -1,0 +1,11 @@
+export const CONFIDENCE_AUTO_COMMIT_THRESHOLD = 0.85;
+export const UNDO_WINDOW_MS = 30_000;
+export const HIGH_AMOUNT_CONFIRMATION_PAISE = 500_000;
+export const MAX_AUDIO_CLIP_SECONDS = 10;
+export const AUDIO_SAMPLE_RATE_HZ = 16_000;
+export const MAX_API_PAYLOAD_BYTES = 4_000_000;
+export const API_REQUEST_TIMEOUT_MS = 15_000;
+export const DEFAULT_LOW_STOCK_THRESHOLD = 5;
+export const MIN_FONT_SIZE_SP = 18;
+export const MAX_FONT_SIZE_SP = 28;
+export const DEFAULT_FONT_SIZE_SP = 20;
