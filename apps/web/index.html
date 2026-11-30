@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f8fb" />
+    <title>BolKhata — Voice-first bookkeeping</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=interest-ui-v1" />
+    <link rel="stylesheet" href="reference-dashboard.css?v=ledger-inventory" />
+    <link rel="stylesheet" href="avatar-fixes.css?v=voice-nlp-v1" />
+    <link rel="stylesheet" href="ledger-nlp.css?v=ledger-v1" />
+    <link rel="stylesheet" href="responsive-additions.css?v=responsive-v1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">B</span><span>BolKhata</span></div>
+        <div class="shop-switcher"><span class="shop-avatar">RK</span><span><b>Ramesh Kirana</b><small>Ghaziabad, UP</small></span><span class="chevron">⌄</span></div>
+        <nav aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview"><span>⌂</span>Overview</button>
+          <button class="nav-item" data-view="ledger"><span>₹</span>Ledger</button>
+          <button class="nav-item" data-view="inventory"><span>▦</span>Inventory</button>
+          <button class="nav-item" data-view="customers"><span>♙</span>Customers</button>
+        </nav>
+        <div class="sidebar-bottom"><button class="nav-item"><span>⚙</span>Settings</button><div class="offline"><i></i> Offline-ready</div></div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar"><div><p class="eyebrow">WEDNESDAY, 27 NOVEMBER 2026</p><h1>Good morning, Ramesh <span>👋</span></h1></div><div class="top-actions"><button class="icon-button" title="Notifications">♧<b class="notification-dot"></b></button><select aria-label="Language"><option>English</option><option>हिन्दी</option><option>Hinglish</option></select><div class="user-avatar">RS</div></div></header>
+
+        <section class="hero-card"><div><span class="live-pill"><i></i> LIVE ASSISTANT</span><h2>Tell me what happened today.</h2><p>Speak naturally in your language. I’ll keep your khata updated.</p></div><div class="mic-controls"><button class="mic-button" id="micButton" aria-label="Start voice entry"><span class="mic-ring">♩</span><small>Tap to speak</small></button><button class="stop-mic-button" id="stopMicButton" type="button" disabled>Stop recording</button><span class="mic-duration" id="micDuration">00:00</span></div></section>
+
+        <div class="toast" id="toast" role="status"><span>✓</span><div><b>Entry added</b><small>₹240 credit to Sunil Sharma</small></div></div>
+
+        <div id="overview" class="view active-view">
+          <section class="section-heading"><div><h3>Today at a glance</h3><p>Here’s how your shop is doing.</p></div><button class="text-button" data-view="ledger">View full ledger <span>→</span></button></section>
+          <div class="metric-grid"><article class="metric-card blue"><span class="metric-icon">↗</span><p>Sales today</p><strong>₹12,480</strong><small><em>↑ 12.5%</em> vs yesterday</small></article><article class="metric-card red"><span class="metric-icon">◔</span><p>Credit pending</p><strong>₹8,920</strong><small><em>3 customers</em> need a reminder</small></article><article class="metric-card green"><span class="metric-icon">✓</span><p>Cash collected</p><strong>₹9,650</strong><small><em>77%</em> of today’s sales</small></article></div>
+          <div class="dashboard-grid"><section class="panel"><div class="panel-heading"><div><h3>Recent activity</h3><p>Your latest khata entries</p></div><button class="filter-button">Today ▾</button></div><div class="activity-list" id="activityList"><div class="activity-row"><span class="activity-avatar orange">SS</span><div><b>Sunil Sharma</b><small>Credit · 2 kg Rice, 1 Oil</small></div><strong class="amount owed">+ ₹240</strong><time>10:42 AM</time></div><div class="activity-row"><span class="activity-avatar purple">PM</span><div><b>Priya Medicals</b><small>Payment received</small></div><strong class="amount paid">− ₹1,200</strong><time>09:18 AM</time></div><div class="activity-row"><span class="activity-avatar teal">AK</span><div><b>Anil Kumar</b><small>Credit · 5 kg Atta</small></div><strong class="amount owed">+ ₹310</strong><time>Yesterday</time></div></div><button class="full-button" data-view="ledger">See all activity <span>→</span></button></section><section class="panel stock-panel"><div class="panel-heading"><div><h3>Stock watch</h3><p>Items that need attention</p></div><button class="text-button" data-view="inventory">Manage <span>→</span></button></div><div class="stock-item"><span class="product-icon rice">▥</span><div><b>Fortune Rice 5 kg</b><small>Only 2 left</small><div class="progress"><i style="width:18%"></i></div></div><strong>2</strong></div><div class="stock-item"><span class="product-icon oil">◒</span><div><b>Fortune Oil 1 L</b><small>Only 4 left</small><div class="progress"><i style="width:31%"></i></div></div><strong>4</strong></div><div class="stock-item"><span class="product-icon soap">✦</span><div><b>Surf Excel 1 kg</b><small>Only 6 left</small><div class="progress green-bar"><i style="width:48%"></i></div></div><strong>6</strong></div></section></div>
+          <section class="tip-card"><span class="bulb">✦</span><div><b>Quick tip</b><p>Try saying: <strong>“Sunil ne 2 kilo chawal udhaar liya”</strong></p></div><button class="outline-button" id="tryTip">Try it <span>→</span></button></section>
+        </div>
+
+        <div id="ledger" class="view"><section class="section-heading"><div><h3>Ledger</h3><p>All customer payments and credit entries.</p></div><button class="primary-button" id="addEntry">+ Add entry</button></section><div class="panel table-panel"><div class="ledger-summary"><span><small>Outstanding credit</small><b>₹8,920</b></span><span><small>Collected this month</small><b>₹42,680</b></span><span><small>Customers with balance</small><b>3</b></span></div><div class="ledger-table"><div class="table-row table-head"><span>Customer</span><span>Last activity</span><span>Balance</span><span>Status</span></div><div class="table-row"><span><b>Sunil Sharma</b><small>Last entry today</small></span><span>Credit · ₹240</span><strong class="owed">₹2,840</strong><span class="status owed-bg">Reminder due</span></div><div class="table-row"><span><b>Anil Kumar</b><small>Last entry yesterday</small></span><span>Credit · ₹310</span><strong class="owed">₹1,680</strong><span class="status neutral-bg">Open</span></div><div class="table-row"><span><b>Priya Medicals</b><small>Paid today</small></span><span>Payment · ₹1,200</span><strong class="paid">₹0</strong><span class="status paid-bg">Settled</span></div></div></div></div>
+
+        <div id="inventory" class="view"><section class="section-heading"><div><h3>Inventory</h3><p>Keep your shelves ready for customers.</p></div><button class="primary-button" id="addStock">+ Add stock</button></section><div class="inventory-grid"><article class="inventory-card low"><div class="product-icon rice large" aria-label="Rice">🌾</div><span class="stock-status">LOW STOCK</span><h4>Fortune Rice 5 kg</h4><p>Grocery · SKU 10024</p><strong>2 <small>packs left</small></strong><button class="outline-button restock">Restock</button></article><article class="inventory-card low"><div class="product-icon oil large" aria-label="Cooking oil">🫗</div><span class="stock-status">LOW STOCK</span><h4>Fortune Oil 1 L</h4><p>Grocery · SKU 10031</p><strong>4 <small>bottles left</small></strong><button class="outline-button restock">Restock</button></article><article class="inventory-card healthy"><div class="product-icon soap large" aria-label="Laundry detergent">✦</div><span class="stock-status">HEALTHY</span><h4>Surf Excel 1 kg</h4><p>Home care · SKU 10208</p><strong>24 <small>packs left</small></strong><button class="outline-button restock">Manage</button></article></div></div>
+
+        <div id="customers" class="view"><section class="section-heading"><div><h3>Customers</h3><p>Your regular customers and their khata.</p></div><button class="primary-button">+ Add customer</button></section><div class="customer-cards"><article class="customer-card"><span class="activity-avatar orange">SS</span><div><h4>Sunil Sharma</h4><p>3 entries · Last seen today</p></div><strong>₹2,840 <small>due</small></strong></article><article class="customer-card"><span class="activity-avatar purple">PM</span><div><h4>Priya Medicals</h4><p>12 entries · Paid today</p></div><strong class="paid">₹0 <small>settled</small></strong></article><article class="customer-card"><span class="activity-avatar teal">AK</span><div><h4>Anil Kumar</h4><p>6 entries · Last seen yesterday</p></div><strong>₹1,680 <small>due</small></strong></article></div></div>
+      </main>
+    </div>
+<script src="services/rate-provider.js?v=rate-provider-v1"></script>
+<script src="app.js?v=voice-integration-v1"></script>
+<script src="stock-units.js?v=stock-units-v1"></script>
+<script src="ledger-nlp.js?v=inventory-store-v7"></script>
+<script src="entry-dialogs.js?v=interest-integration-v1"></script>
+<script type="module" src="payment-words.mjs?v=phrases-v1"></script>
+<script type="module" src="stock-rates.mjs?v=rates-v1"></script>
+<script type="module" src="voice-sales.mjs?v=voice-integration-v1"></script>
+<script type="module" src="firebase-auth.js?v=auth-v1"></script>
+  </body>
+</html>

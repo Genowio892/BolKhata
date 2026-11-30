@@ -1,0 +1,31 @@
+.phone-nav { display:none; }
+#viewMode { min-height:36px; border:1px solid #e1e9e3; border-radius:8px; padding:6px 8px; color:inherit; background:var(--surface); font:inherit; font-size:10px; }
+@media(max-width:600px) {
+  .phone-nav { position:fixed; z-index:40; left:0; right:0; bottom:0; display:grid; grid-template-columns:repeat(5,1fr); gap:2px; padding:6px max(6px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left)); border-top:1px solid var(--line); background:var(--surface); }
+  .phone-nav .nav-item { display:grid; place-items:center; min-height:44px; padding:4px 2px; color:var(--ink); font-size:10px; }
+  .phone-nav .nav-item.active { color:var(--green-bg); background:var(--mint); }
+  .app-shell { padding-bottom:62px; }
+  .main-content { width:100%; }
+  .metric-card,.panel,.inventory-card { width:100%; }
+  .mic-button { width:96px; height:96px; }
+  .topbar { gap:8px; }
+  .topbar h1 { max-width:210px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .top-actions { flex-wrap:wrap; justify-content:flex-end; }
+  #viewMode { min-height:44px; max-width:110px; }
+}
+@media(min-width:601px) { .phone-nav { display:none; } }
+body.force-phone .phone-nav { display:grid; }
+body.force-phone .sidebar { display:none !important; }
+body.force-phone .app-shell { margin:0; border-radius:0; padding-bottom:62px; }
+body.force-phone .main-content { padding:20px 15px; }
+body.force-phone .inventory-grid,body.force-phone .dashboard-grid,body.force-phone .customer-entry-layout,body.force-phone .settings-grid { grid-template-columns:1fr; }
+body.force-phone .phone-nav .nav-item { min-height:44px; }
+body.force-desktop .phone-nav { display:none !important; }
+body.force-desktop .sidebar { display:flex !important; }
+body.force-desktop .app-shell { margin:21px auto; border-radius:17px; padding-bottom:0; }
+body.force-desktop .main-content { padding:22px 25px 32px; }
+@media(max-width:600px) {
+  body.force-desktop .sidebar { width:222px; padding:28px 14px 20px; }
+  body.force-desktop .brand>span:last-child,body.force-desktop .shop-switcher span:not(.shop-avatar),body.force-desktop .chevron,body.force-desktop .nav-item { font-size:10px; }
+  body.force-desktop .main-content { padding:22px 25px 32px; }
+}

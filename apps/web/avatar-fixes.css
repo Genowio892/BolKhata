@@ -1,0 +1,30 @@
+.activity-avatar,
+.activity-row .activity-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 9999px;
+  line-height: 1;
+  text-align: center;
+}
+
+.activity-row {
+  grid-template-columns: 40px minmax(0, 1fr) auto 90px;
+}
+
+@media (max-width: 600px) {
+  .activity-row {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    gap: 9px;
+  }
+
+  .activity-row time {
+    grid-column: 2 / -1;
+    text-align: left;
+  }
+}

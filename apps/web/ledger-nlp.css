@@ -1,0 +1,81 @@
+.stock-category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+
+.stock-category-tabs button,
+.stock-category-badge,
+.intent-badge {
+  border: 1px solid #d9e5df;
+  border-radius: 999px;
+  background: #f4f8f5;
+  color: #17633f;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 12px;
+}
+
+.stock-category-tabs button:hover,
+.stock-category-tabs button:focus-visible {
+  background: #dff2e7;
+}
+
+.intent-badge {
+  display: inline-flex;
+  margin-bottom: 14px;
+}
+
+.stock-category-badge {
+  display: block;
+  margin-top: 6px;
+  width: fit-content;
+}
+
+.inventory-card[hidden] {
+  display: none;
+}
+
+.stock-category-tabs button.active {
+  background: #17633f;
+  border-color: #17633f;
+  color: #fff;
+}
+
+.data-entry-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(4, 35, 24, 0.42);
+}
+
+.data-entry-modal {
+  width: min(680px, 100%);
+  max-height: min(760px, 92vh);
+  overflow: auto;
+  position: relative;
+  border-radius: 22px;
+  background: #fff;
+  padding: 28px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .2);
+}
+
+.data-entry-modal h2 { margin: 0 36px 6px 0; color: #10241b; }
+.data-entry-subtitle { margin: 0 0 22px; color: #71857b; }
+.data-entry-close { position: absolute; top: 16px; right: 18px; border: 0; border-radius: 50%; width: 36px; height: 36px; background: #edf6ef; color: #246543; font-size: 24px; cursor: pointer; }
+.data-entry-form label { display: grid; gap: 7px; color: #25372e; font-weight: 700; font-size: 13px; }
+.data-entry-form input, .data-entry-form select { width: 100%; box-sizing: border-box; border: 1px solid #d7e5dc; border-radius: 11px; padding: 12px; font: inherit; color: #1f3028; background: #fff; }
+.data-entry-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.data-entry-error { min-height: 20px; margin: 14px 0 0; color: #c74444; font-size: 13px; }
+.data-entry-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+
+@media (max-width: 620px) {
+  .data-entry-modal { padding: 22px 18px; }
+  .data-entry-grid { grid-template-columns: 1fr; }
+  .data-entry-actions { flex-direction: column-reverse; }
+  .data-entry-actions button { width: 100%; }
+}

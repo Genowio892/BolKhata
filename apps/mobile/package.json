@@ -1,0 +1,12 @@
+{
+  "name": "@bolkhata/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "sync:android": "npx cap sync android", "open:android": "npx cap open android", "sync:ios": "npx cap sync ios" },
+  "dependencies": {
+    "@capacitor-community/speech-recognition": "^6.0.0", "@capacitor-community/text-to-speech": "^6.0.0",
+    "@capacitor/android": "^6.1.2", "@capacitor/core": "^6.1.2", "@capacitor/haptics": "^6.0.2",
+    "@capacitor/ios": "^6.1.2", "@capacitor/share": "^6.0.3"
+  },
+  "devDependencies": { "@capacitor/cli": "^6.1.2" }
+}

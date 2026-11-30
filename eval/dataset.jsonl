@@ -1,0 +1,5 @@
+{"id":"hi-01","lang":"hi","transcript":"रमेश को 2 किलो चावल उधार लिख दो","expected_intent":"ADD_CREDIT_SALE","expected_customer":"रमेश","expected_qty":2,"expected_amount_paise":null}
+{"id":"hinglish-01","lang":"hinglish","transcript":"Priya ne dhai sau rupaye cash diye","expected_intent":"RECORD_PAYMENT_RECEIVED","expected_customer":"Priya","expected_qty":null,"expected_amount_paise":25000}
+{"id":"bhojpuri-01","lang":"bhojpuri","transcript":"Ramesh wa 2 kil wa Chawal Lai Gawa","expected_intent":"ADD_CREDIT_SALE","expected_customer":"Ramesh","expected_qty":2,"expected_amount_paise":null}
+{"id":"mr-01","lang":"mr","transcript":"पाटील यांनी सव्वा तीन लिटर तेल उधार घेतलं","expected_intent":"ADD_CREDIT_SALE","expected_customer":"पाटील","expected_qty":3.25,"expected_amount_paise":null}
+{"id":"ta-01","lang":"ta","transcript":"முருகன் 2 கிலோ அரிசி கடன் எடுத்தார்","expected_intent":"ADD_CREDIT_SALE","expected_customer":"முருகன்","expected_qty":2,"expected_amount_paise":null}
