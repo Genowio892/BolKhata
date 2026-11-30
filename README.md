@@ -24,4 +24,3 @@ Early development. Contributions, dialect samples, and shopkeeper feedback are w
 
 **License:** MIT
 
-This is about 200 words. For GitHub's one-line repo description field, use: *"Hands-free vernacular voice bookkeeping and inventory assistant for Indian kirana shops. PWA + mobile."*
