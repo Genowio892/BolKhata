@@ -1,0 +1,22 @@
+{
+  "updatedOn": "2026-11-30",
+  "note": "Approximate Indian retail rates, editable by the shopkeeper. Not live market prices.",
+  "items": {
+    "Rice": {"unit":"kg","price":65},
+    "Wheat": {"unit":"kg","price":30},
+    "Atta": {"unit":"kg","price":38},
+    "Toor Dal": {"unit":"kg","price":145},
+    "Moong Dal": {"unit":"kg","price":125},
+    "Sugar": {"unit":"kg","price":45},
+    "Salt": {"unit":"kg","price":22},
+    "Tea": {"unit":"kg","price":420},
+    "Mustard Oil": {"unit":"litre","price":170},
+    "Sunflower Oil": {"unit":"litre","price":155},
+    "Milk": {"unit":"litre","price":62},
+    "Biscuits": {"unit":"packet","price":10},
+    "Chips": {"unit":"packet","price":10},
+    "Namkeen": {"unit":"packet","price":20},
+    "Rajma": {"unit":"kg","price":135},
+    "Chickpeas": {"unit":"kg","price":95}
+  }
+}
